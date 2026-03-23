@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memories 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="fade-in">
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress-text">Perjalanan 4 dari 8</div>
+            <div class="progress-fill" style="width: 50%"></div>
+        </div>
+        
+        <div class="memory-container">
+            <div class="memory-envelope" onclick="openMemory()">
+                <div class="memory-icon">💌</div>
+                <p>Click to read my heart</p>
+            </div>
+            
+            <div id="memoryContent" class="memory-content hidden">
+                <div class="letter-text">
+                    <p>Dear Love,</p>
+                    <div class="photo-gallery">
+                        <img src="assets/images/memory1.jpg" alt="Memory 1">
+                        <img src="assets/images/memory2.jpg" alt="Memory 2">
+                        <img src="assets/images/memory3.jpg" alt="Memory 3">
+                    </div>
+                    <p>Every moment with you feels like a dream. From our first laugh to every hug since...</p>
+                    <p>Your smile lights up my world brighter than the sun. I fall for you more every day.</p>
+                    <p>Forever yours,<br><span class="signature">💕</span></p>
+                </div>
+                <button class="next-btn" onclick="goNext('video.html')">Lanjut →</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/progress.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

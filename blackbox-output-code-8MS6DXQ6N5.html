@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Songs 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="fade-in">
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress-text">Perjalanan 3 dari 8</div>
+            <div class="progress-fill" style="width: 37.5%"></div>
+        </div>
+        
+        <div class="music-container">
+            <h1>Choose Our Song 🎵</h1>
+            <p>Pick one special song for our journey</p>
+            
+            <div id="songList" class="song-list">
+                <!-- Songs populated by JS -->
+            </div>
+            
+            <button id="continueBtn" class="next-btn hidden" onclick="goNext('memory.html')">
+                Lanjut dengan lagu ini → 
+            </button>
+        </div>
+    </div>
+    
+    <script src="assets/js/progress.js"></script>
+    <script src="assets/js/music.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

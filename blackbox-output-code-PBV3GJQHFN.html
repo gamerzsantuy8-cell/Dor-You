@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Puzzle 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="fade-in">
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress-text">Perjalanan 2 dari 8</div>
+            <div class="progress-fill" style="width: 25%"></div>
+        </div>
+        
+        <div class="game-container">
+            <h1>Put Me Together 🧩</h1>
+            <p>Drag the pieces to complete the picture</p>
+            
+            <div class="puzzle-container">
+                <div id="puzzleBoard" class="puzzle-board"></div>
+                <div id="completeImage" class="complete-image hidden">
+                    <img src="assets/images/puzzle-image.jpg" alt="Complete">
+                    <div class="romantic-message">
+                        <h2>Beautiful, just like you 💕</h2>
+                        <button class="next-btn" onclick="goNext('music.html')">Lanjut →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/progress.js"></script>
+    <script src="assets/js/puzzle-game.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Promise 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="fade-in final-page">
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress-text">Perjalanan 7 dari 8</div>
+            <div class="progress-fill" style="width: 87.5%"></div>
+        </div>
+        
+        <div class="final-container">
+            <audio id="finalMusic" loop></audio>
+            
+            <div class="final-letter" onclick="openFinalLetter()">
+                <img src="assets/images/letter-closed.png" alt="Closed Letter" id="letterIcon">
+                <p>One last promise...</p>
+            </div>
+            
+            <div id="finalLetterContent" class="final-letter-content hidden">
+                <div class="letter-text">
+                    <p>My dearest love,</p>
+                    <p>I promise to love you through every sunrise and sunset, every laugh and tear.</p>
+                    <p>You are my forever. My heart beats for you alone. 💕</p>
+                    <p>Will you be mine always?</p>
+                    <div class="signature">Your forever love</div>
+                </div>
+            </div>
+            
+            <button id="endBtn" class="end-btn hidden" onclick="endExperience()">End 💖</button>
+        </div>
+    </div>
+    
+    <script src="assets/js/progress.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

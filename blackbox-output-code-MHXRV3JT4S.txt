@@ -1,0 +1,36 @@
+romantic-website/
+├── index.html
+├── emoji-game.html
+├── puzzle-game.html
+├── music.html
+├── memory.html
+├── video.html
+├── qr.html
+├── final.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── login.js
+│   │   ├── emoji-game.js
+│   │   ├── puzzle-game.js
+│   │   ├── music.js
+│   │   └── progress.js
+│   ├── audio/
+│   │   ├── default-song.mp3
+│   │   ├── song1.mp3
+│   │   ├── song2.mp3
+│   │   ├── song3.mp3
+│   │   └── song4.mp3
+│   ├── images/
+│   │   ├── puzzle-image.jpg
+│   │   ├── memory1.jpg
+│   │   ├── memory2.jpg
+│   │   ├── memory3.jpg
+│   │   ├── qr-code.png
+│   │   ├── heart.png
+│   │   ├── letter-closed.png
+│   │   └── letter-open.png
+│   └── video/
+│       └── special-video.mp4
